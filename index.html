@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BookShare — Nicole Armijo</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-left">
+      <span class="badge">Proyecto Android · Nicole Armijo</span>
+      <h1 class="hero-title">Book<em>Share</em></h1>
+      <p class="hero-subtitle">Comparte libros, conecta comunidades</p>
+      <p class="hero-desc">
+        Una app nativa Android para el préstamo y circulación de libros físicos entre vecinos,
+        a través de puntos de intercambio neutrales. Sin costo. Sin barreras. Solo lectores.
+      </p>
+      <div class="hero-ctas">
+        <a href="https://github.com/nashingiru/bookshare" target="_blank" class="btn-primary">Ver en GitHub</a>
+        <a href="#como-funciona" class="btn-outline">Cómo funciona</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="phone-mockup">
+        <div class="phone-screen">
+          <div class="phone-header">📚 BookShare</div>
+          <div class="book-card-mini">
+            <div class="book-cover-mini" style="background:linear-gradient(135deg,#c97d2e,#8b3a1e)"></div>
+            <div class="book-info-mini">
+              <div class="book-title-mini">El Aliento de los Dioses</div>
+              <div class="book-author-mini">Brandon Sanderson</div>
+              <div class="book-status">✓ Disponible</div>
+            </div>
+          </div>
+          <div class="book-card-mini">
+            <div class="book-cover-mini" style="background:linear-gradient(135deg,#4a6741,#2a3a22)"></div>
+            <div class="book-info-mini">
+              <div class="book-title-mini">Nacidos de la bruma</div>
+              <div class="book-author-mini">Brandon Sanderson</div>
+              <div class="book-status">✓ Disponible</div>
+            </div>
+          </div>
+          <div class="book-card-mini">
+            <div class="book-cover-mini" style="background:linear-gradient(135deg,#2e5a8b,#1a3a5e)"></div>
+            <div class="book-info-mini">
+              <div class="book-title-mini">El problema de los 3 cuerpos</div>
+              <div class="book-author-mini">Cixin Liu</div>
+              <div class="book-status" style="color:#c97d2e">⏳ Prestado</div>
+            </div>
+          </div>
+          <div class="phone-nav">
+            <div class="nav-dot active"></div>
+            <div class="nav-dot"></div>
+            <div class="nav-dot"></div>
+            <div class="nav-dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STRIP -->
+  <div class="concept-strip">
+    <div class="concept-strip-inner">
+      <span>📚 Comparte libros</span><span class="dot">◆</span>
+      <span>📍 Puntos vecinales</span><span class="dot">◆</span>
+      <span>⭐ Reputación comunitaria</span><span class="dot">◆</span>
+      <span>✈️ El libro viaja contigo</span><span class="dot">◆</span>
+      <span>🤝 Sin costo, sin barreras</span><span class="dot">◆</span>
+      <span>📱 Android nativo</span><span class="dot">◆</span>
+      <span>📚 Comparte libros</span><span class="dot">◆</span>
+      <span>📍 Puntos vecinales</span><span class="dot">◆</span>
+      <span>⭐ Reputación comunitaria</span><span class="dot">◆</span>
+      <span>✈️ El libro viaja contigo</span><span class="dot">◆</span>
+      <span>🤝 Sin costo, sin barreras</span><span class="dot">◆</span>
+      <span>📱 Android nativo</span><span class="dot">◆</span>
+    </div>
+  </div>
+
+  <!-- HOW IT WORKS -->
+  <section id="como-funciona" class="how-section">
+    <div class="how-header reveal">
+      <p class="section-label">Flujo de uso</p>
+      <h2 class="section-title">¿Cómo funciona<br>BookShare?</h2>
+    </div>
+    <div class="steps-grid reveal">
+      <div class="step-card">
+        <div class="step-number">01</div>
+        <div class="step-icon">📖</div>
+        <h3 class="step-title">Registra tu libro</h3>
+        <p class="step-desc">Agrega los libros que quieres compartir. La app busca la portada automáticamente desde Open Library usando el ISBN o el título.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-number">02</div>
+        <div class="step-icon">📍</div>
+        <h3 class="step-title">Déjalo en un punto</h3>
+        <p class="step-desc">Lleva tu libro a un punto neutral registrado: una librería vecinal, café o local comercial de tu barrio.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-number">03</div>
+        <div class="step-icon">📨</div>
+        <h3 class="step-title">Alguien lo solicita</h3>
+        <p class="step-desc">Otro usuario encuentra el libro en la app y te envía una solicitud con un mensaje. Tú aceptas o rechazas la solicitud.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-number">04</div>
+        <div class="step-icon">🔁</div>
+        <h3 class="step-title">El libro viaja</h3>
+        <p class="step-desc">El libro puede volver a su dueño original o seguir circulando entre nuevos lectores. Cada préstamo suma distancia viajada.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features-section">
+    <div class="features-inner">
+      <div class="features-header reveal">
+        <div>
+          <p class="section-label">Funcionalidades</p>
+          <h2 class="section-title" style="color:var(--paper)">Lo que la app<br>hace hoy</h2>
+        </div>
+        <p class="features-intro">
+          BookShare v1.0 es una app Android nativa completamente funcional con autenticación,
+          catálogo de libros, solicitudes de préstamo en tiempo real y sincronización con la nube.
+        </p>
+      </div>
+      <div class="features-grid reveal">
+        <div class="feature-card">
+          <div class="feature-icon">🔐</div>
+          <h3 class="feature-title">Autenticación Firebase</h3>
+          <p class="feature-desc">Registro e inicio de sesión con email/contraseña. Validaciones en tiempo real. Sesión persistente entre aperturas.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🔍</div>
+          <h3 class="feature-title">Búsqueda Open Library</h3>
+          <p class="feature-desc">Autocompletado de datos del libro (título, autor, portada) consultando la API de Open Library en tiempo real.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🖼️</div>
+          <h3 class="feature-title">Portadas automáticas</h3>
+          <p class="feature-desc">Al agregar un libro, la app resuelve la portada automáticamente vía ISBN o búsqueda por título y autor.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📋</div>
+          <h3 class="feature-title">Gestión de préstamos</h3>
+          <p class="feature-desc">Solicitudes de préstamo con estados: pendiente, aceptada, rechazada, devuelta. Guardadas en Firestore y Room.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📱</div>
+          <h3 class="feature-title">Offline-first con Room</h3>
+          <p class="feature-desc">Caché local con Room para funcionamiento sin conexión. Sincronización automática al recuperar conectividad.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🧪</div>
+          <h3 class="feature-title">Tests automatizados</h3>
+          <p class="feature-desc">14+ pruebas: unitarias (JUnit + Mockito) e instrumentales (Espresso + Room in-memory) con cobertura de ViewModels y DAOs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREENS -->
+
+  <section class="screens-section">
+    <div class="screens-inner">
+      <div class="screens-header reveal">
+        <p class="section-label">Interfaz</p>
+        <h2 class="section-title">4 pantallas principales</h2>
+      </div>
+      <div class="screens-grid reveal">
+
+        <!-- SPLASH-->
+        <div class="screen-card" onclick="openLightbox('assets/images/screenshots/splash.png')">
+          <div class="screen-photo">
+            <img src="assets/images/screenshots/splash.png" alt="splash screen">
+        </div>
+          <div class="screen-info">
+            <div class="screen-name">Splash</div>
+            <div class="screen-desc-s">Animación de entrada con detección de sesión</div>
+          </div>
+        </div>
+
+        <!-- HOME -->
+        <div class="screen-card" onclick="openLightbox('assets/images/screenshots/home.png')">
+          <div class="screen-photo">
+       <img src="assets/images/screenshots/home.png" alt="home screen">
+     </div>
+          <div class="screen-info">
+            <div class="screen-name">Home</div>
+            <div class="screen-desc-s">RecyclerView con búsqueda y pull-to-refresh</div>
+          </div>
+        </div>
+
+        <!-- DETALLE -->
+        <div class="screen-card" onclick="openLightbox('assets/images/screenshots/detail.png')">
+          <div class="screen-photo">
+       <img src="assets/images/screenshots/detail.png" alt="detail screen">
+     </div>
+          <div class="screen-info">
+            <div class="screen-name">Detalle</div>
+            <div class="screen-desc-s">Portada, info dinámica y botón de solicitud</div>
+          </div>
+        </div>
+
+        <!-- PRÉSTAMOS -->
+        <div class="screen-card" onclick="openLightbox('assets/images/screenshots/loans.png')">
+          <div class="screen-photo">
+       <img src="assets/images/screenshots/loans.png" alt="loans screen">
+     </div>
+          <div class="screen-info">
+            <div class="screen-name">Préstamos</div>
+            <div class="screen-desc-s">Gestión de solicitudes recibidas y enviadas</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TECH STACK -->
+  <section class="tech-section">
+    <div class="tech-header reveal">
+      <p class="section-label">Stack técnico</p>
+      <h2 class="section-title">Construido con</h2>
+    </div>
+    <div class="tech-grid reveal">
+      <div class="tech-item"><div class="tech-name">Kotlin</div><div class="tech-role">Lenguaje</div></div>
+      <div class="tech-item"><div class="tech-name">MVVM</div><div class="tech-role">Arquitectura</div></div>
+      <div class="tech-item"><div class="tech-name">Room</div><div class="tech-role">Base de datos local</div></div>
+      <div class="tech-item"><div class="tech-name">Retrofit</div><div class="tech-role">API REST</div></div>
+      <div class="tech-item"><div class="tech-name">Firestore</div><div class="tech-role">Backend remoto</div></div>
+      <div class="tech-item"><div class="tech-name">Hilt</div><div class="tech-role">Inyección dep.</div></div>
+      <div class="tech-item"><div class="tech-name">Coroutines</div><div class="tech-role">Async</div></div>
+      <div class="tech-item"><div class="tech-name">LiveData</div><div class="tech-role">Observabilidad</div></div>
+      <div class="tech-item"><div class="tech-name">Navigation</div><div class="tech-role">Rutas + SafeArgs</div></div>
+      <div class="tech-item"><div class="tech-name">Glide</div><div class="tech-role">Carga de imágenes</div></div>
+      <div class="tech-item"><div class="tech-name">Espresso</div><div class="tech-role">Tests UI</div></div>
+      <div class="tech-item"><div class="tech-name">Crashlytics</div><div class="tech-role">Monitoreo</div></div>
+    </div>
+  </section>
+
+  <!-- ARCH -->
+  <section class="arch-section">
+    <div class="arch-inner">
+      <div class="arch-text reveal">
+        <p class="section-label">Arquitectura</p>
+        <h2 class="section-title">MVVM en capas<br>bien definidas</h2>
+        <p class="arch-desc">
+          La app separa responsabilidades en capas: la UI solo observa LiveData,
+          los ViewModels contienen la lógica de negocio, y los Repositories
+          abstraen las fuentes de datos (Room local + Firestore remoto + Open Library API).
+        </p>
+        <a href="https://github.com/nashingiru/bookshare" target="_blank" class="btn-primary">Ver código fuente</a>
+      </div>
+      <div class="arch-diagram reveal">
+        <div class="arch-layer">
+          <div class="arch-layer-name">UI Layer</div>
+          <div class="arch-layer-items">Fragments · ViewBinding · LiveData observers · Navigation</div>
+        </div>
+        <div class="arch-layer">
+          <div class="arch-layer-name">ViewModel Layer</div>
+          <div class="arch-layer-items">AuthViewModel · BooksViewModel · LoansViewModel · Hilt</div>
+        </div>
+        <div class="arch-layer">
+          <div class="arch-layer-name">Repository Layer</div>
+          <div class="arch-layer-items">AuthRepository · BookRepository · LoanRepository</div>
+        </div>
+        <div class="arch-layer">
+          <div class="arch-layer-name">Data Layer</div>
+          <div class="arch-layer-items">Room (local) · Firebase Firestore · Retrofit + Open Library</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROADMAP -->
+  <section class="roadmap-section">
+    <div class="roadmap-header reveal">
+      <p class="section-label">Próximas funcionalidades</p>
+      <h2 class="section-title">El libro sigue<br>su viaje</h2>
+    </div>
+    <div class="roadmap-list reveal">
+      <div class="roadmap-item">
+        <div class="roadmap-icon">📍</div>
+        <div class="roadmap-info">
+          <div class="roadmap-title">Geolocalización</div>
+          <div class="roadmap-desc">Libros y puntos de intercambio geolocalizados. Encuentra libros disponibles cerca de donde estás.</div>
+        </div>
+        <div class="roadmap-tag tag-soon">Próximo</div>
+      </div>
+      <div class="roadmap-item">
+        <div class="roadmap-icon">✈️</div>
+        <div class="roadmap-info">
+          <div class="roadmap-title">Viaje del libro</div>
+          <div class="roadmap-desc">Cada libro acumula kilómetros viajados a lo largo de todos sus préstamos. El libro "viaja" junto a cada lector.</div>
+        </div>
+        <div class="roadmap-tag tag-soon">Próximo</div>
+      </div>
+      <div class="roadmap-item">
+        <div class="roadmap-icon">⭐</div>
+        <div class="roadmap-info">
+          <div class="roadmap-title">Sistema de reputación</div>
+          <div class="roadmap-desc">Puntos por libros compartidos, devoluciones en buen estado y actividad como punto de intercambio confiable.</div>
+        </div>
+        <div class="roadmap-tag tag-future">Futuro</div>
+      </div>
+      <div class="roadmap-item">
+        <div class="roadmap-icon">🏪</div>
+        <div class="roadmap-info">
+          <div class="roadmap-title">Puntos de intercambio</div>
+          <div class="roadmap-desc">Locales comerciales vecinales registrados como puntos neutrales con perfil y reputación propios.</div>
+        </div>
+        <div class="roadmap-tag tag-future">Futuro</div>
+      </div>
+      <div class="roadmap-item">
+        <div class="roadmap-icon">🔁</div>
+        <div class="roadmap-info">
+          <div class="roadmap-title">Cadena de préstamos</div>
+          <div class="roadmap-desc">Un libro puede seguir circulando entre n usuarios sin necesidad de volver al propietario original.</div>
+        </div>
+        <div class="roadmap-tag tag-future">Futuro</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER CTA -->
+  <section class="footer-cta">
+    <h2 class="footer-cta-title">Uno viaja<br><em>cuando lee</em></h2>
+    <p class="footer-cta-sub">Explora el código fuente.</p>
+    <div class="footer-cta-btns">
+      <a href="https://github.com/nashingiru/bookshare" target="_blank" class="btn-dark">
+        <span>⌥</span> GitHub
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-brand">📚 BookShare</div>
+    <div class="footer-links">
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="https://github.com/nashingiru/bookshare" target="_blank">GitHub</a>
+    </div>
+    <div class="footer-copy">Nicole Armijo · @nashingiru · 2025</div>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+    <img id="lightbox-img" src="" alt="Captura de pantalla" />
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
